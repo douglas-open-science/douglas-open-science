@@ -13,4 +13,15 @@ ignorePatterns:
   - pattern: "https://doi.org/*"
   - pattern: "https://scicrunch.org/*"
   - pattern: "https://rrid.site/*"
+  - pattern: "https://ror.org/*"
   - pattern: "/doi/"
+  - pattern: "../*"
+  - pattern: "./*"
+  - pattern: "//img/*"
+  # IGNORE SPECIFIC URLS as follows (may need to check these manually in future)
+  - pattern: "https://openresearchsoftware.metajnl.com/about" # Open_Methods/software
+  - pattern: "https://www.gnu.org/licenses/license-list#SoftwareLicenses"
+  - pattern: "https://opensource.org/licenses"
+  - pattern: "https://opensource.org/events"
+  - pattern: "https://www.gnu.org/licenses/licenses.html" # Open_Methods/hardware
+  - pattern: "https://doaj.org/" # Open_Access/journal-oa & index

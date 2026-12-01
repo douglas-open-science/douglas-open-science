@@ -19,13 +19,13 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #1243ae;
-  --ifm-color-primary-dark: #143e99;
+  --ifm-color-primary: #39c0d7;
+  --ifm-color-primary-dark: #1c8ea2;
   --ifm-color-primary-darker: #1fa588;
   --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #0f45b9;
-  --ifm-color-primary-lighter: #104ed4;
-  --ifm-color-primary-lightest: #2b6af2;
+  --ifm-color-primary-light: #39c0d7;
+  --ifm-color-primary-lighter: #a2d4f2;
+  --ifm-color-primary-lightest: #cfe4f3;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 

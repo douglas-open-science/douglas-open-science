@@ -142,6 +142,7 @@ const config: Config = {
       logo: {
         alt: 'Douglas Open Science Logo',
         src: 'img/OS_logo_no_text_square.svg',
+        srcDark: 'img/OS_logo_no_text_square_dark_mode.svg'
       },
       items: [
         {

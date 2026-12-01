@@ -1,8 +1,17 @@
 import React from 'react';
 import DefaultAdmonitionTypes from '@theme-original/Admonition/Types';
 import AdmonitionLayout from '@theme/Admonition/Layout';
-import MyCustomIcon from '@site/static/img/OS_logo_no_text_square.svg';
+import { useColorMode } from '@docusaurus/theme-common';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import LightIcon from '@site/static/img/OS_logo_no_text_square.svg';
+import DarkIcon from '@site/static/img/OS_logo_no_text_square_dark_mode.svg';
 
+function MyCustomIcon() {
+  const { colorMode } = useColorMode();
+  const IconComponent = colorMode === 'dark' ? DarkIcon : LightIcon;
+
+  return <IconComponent />;
+}
 
 function GuideAdmonition(props) {
   return (
